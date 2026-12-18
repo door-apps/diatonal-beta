@@ -8,7 +8,7 @@
 
 **Music you can see.** Diatonal is a **local** music player for Android: your own music, on your phone, in each cover's colour, with frosted glass and zero noise.
 
-This page hands out the **beta** to a small group of testers. It only holds the APKs and their notes; the source code is not public.
+This page hands out the **beta** to a small group of testers. Each version comes with its APK and its notes.
 
 > [!IMPORTANT]
 > This is a **beta**: it may have bugs. Make a backup (Settings › Data) now and then.
@@ -57,7 +57,7 @@ Diatonal is coming to Google Play in 2027. **The Play version will be a separate
 
 **La música se ve.** Diatonal es un reproductor de música **local** para Android: tu propia música, en tu teléfono, con el color de cada portada, vidrio esmerilado y cero ruido.
 
-Esta página reparte la **versión beta** para un grupo pequeño de testers. Aquí solo están las APK y sus notas; el código no es público.
+Esta página reparte la **versión beta** para un grupo pequeño de testers. Cada versión trae su APK y sus notas.
 
 > [!IMPORTANT]
 > Es una **beta**: puede tener fallos. Haz un respaldo (Ajustes › Datos) de vez en cuando.
