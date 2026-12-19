@@ -1,3 +1,13 @@
+<p align="center">
+  <img src=".github/banner.png" alt="Diatonal — Music you can see." width="100%">
+</p>
+
+<p align="center">
+  <img alt="Android 12+" src="https://img.shields.io/badge/Android-12%2B-4F6BFF?style=for-the-badge&logo=android&logoColor=white">
+  <img alt="Offline" src="https://img.shields.io/badge/Offline-no%20accounts-2B3245?style=for-the-badge">
+  <img alt="No ads" src="https://img.shields.io/badge/No%20ads-no%20tracking-2B3245?style=for-the-badge">
+</p>
+
 # Diatonal Beta
 
 **[English](#english) · [Español](#español)**
