@@ -8,6 +8,13 @@
   <img alt="No ads" src="https://img.shields.io/badge/No%20ads-no%20tracking-2B3245?style=for-the-badge">
 </p>
 
+<p align="center">
+  <img src=".github/screens/1-now-playing.webp" alt="Now playing" width="24%">
+  <img src=".github/screens/2-lyrics.webp" alt="Synced lyrics" width="24%">
+  <img src=".github/screens/3-home.webp" alt="Home made from your listening" width="24%">
+  <img src=".github/screens/4-collection.webp" alt="Your collection" width="24%">
+</p>
+
 # Diatonal Beta
 
 **[English](#english) · [Español](#español)**
