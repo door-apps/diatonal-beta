@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/banner.png" alt="Diatonal — Music you can see." width="100%">
+  <img src=".github/banner.webp" alt="Diatonal — Music you can see." width="100%">
 </p>
 
 <p align="center">
