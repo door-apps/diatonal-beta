@@ -6,6 +6,7 @@
   <img alt="Android 12+" src="https://img.shields.io/badge/Android-12%2B-4F6BFF?style=for-the-badge&logo=android&logoColor=white">
   <img alt="Offline" src="https://img.shields.io/badge/Offline-no%20accounts-2B3245?style=for-the-badge">
   <img alt="No ads" src="https://img.shields.io/badge/No%20ads-no%20tracking-2B3245?style=for-the-badge">
+  <a href="https://t.me/diatonal"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-t.me%2Fdiatonal-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -40,7 +41,7 @@ Here you can download the **beta**: each version comes with its APK and its note
 
 ### 🔄 Update
 
-- **Automatic (recommended):** install [Obtainium](https://github.com/ImranR98/Obtainium), tap «Add app» and paste this page's link. It will tell you about each new version.
+- **Automatic (recommended):** install [Obtainium](https://github.com/ImranR98/Obtainium), tap «Add app» and paste this page's link. It will tell you about each new version. Each one is also announced on [Telegram](https://t.me/diatonal).
 - **By hand:** download the new APK and install it over the old one. Your library, playlists and stats are **kept**.
 
 ### 🔒 Check it's the original APK
@@ -56,7 +57,7 @@ Package: `app.tonal.player.beta` (registered with Android developer verification
 ### 🐞 Report a bug
 
 - In the app: **Settings › About › Send a report**. It's a text file (version, phone, sound settings, your library in numbers and unexpected closes); song names are only included if you turn that on. You choose who to send it to: the app sends nothing.
-- In the testers' Telegram group (the link comes with your invitation).
+- On Telegram: news in the **[Diatonal channel](https://t.me/diatonal)**, and bugs and ideas in its group, with `#fallo` (bug) or `#idea`.
 
 Tell us **what happened**, **what you expected** and **the steps** to make it happen again.
 
@@ -89,7 +90,7 @@ Aquí puedes descargar la **versión beta**: cada versión trae su APK y sus not
 
 ### 🔄 Actualizar
 
-- **Automático (recomendado):** instala [Obtainium](https://github.com/ImranR98/Obtainium), toca «Agregar app» y pega el enlace de esta página. Te avisará de cada versión nueva.
+- **Automático (recomendado):** instala [Obtainium](https://github.com/ImranR98/Obtainium), toca «Agregar app» y pega el enlace de esta página. Te avisará de cada versión nueva. También se anuncia cada una en [Telegram](https://t.me/diatonal).
 - **A mano:** descarga la APK nueva e instálala encima. **No se pierden** tu biblioteca, tus listas ni tus estadísticas.
 
 ### 🔒 Comprueba que es la APK original
@@ -105,7 +106,7 @@ Paquete: `app.tonal.player.beta` (registrado en la verificación de desarrollado
 ### 🐞 Reportar un fallo
 
 - En la app: **Ajustes › Acerca de › Enviar un reporte**. Es un archivo de texto (versión, teléfono, ajustes de sonido, tu biblioteca en números y los cierres inesperados); los nombres de canciones solo van si tú lo activas. Tú eliges a quién mandarlo: la app no envía nada.
-- En el grupo de testers de Telegram (el enlace llega con tu invitación).
+- En Telegram: avisos en el **[canal Diatonal](https://t.me/diatonal)**, y fallos e ideas en su grupo, con `#fallo` o `#idea`.
 
 Cuenta **qué pasó**, **qué esperabas** y **los pasos** para que vuelva a pasar.
 
