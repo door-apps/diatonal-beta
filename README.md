@@ -57,7 +57,7 @@ Package: `app.tonal.player.beta` (registered with Android developer verification
 ### 🐞 Report a bug
 
 - In the app: **Settings › About › Send a report**. It's a text file (version, phone, sound settings, your library in numbers and unexpected closes); song names are only included if you turn that on. You choose who to send it to: the app sends nothing.
-- On Telegram: news in the **[Diatonal channel](https://t.me/diatonal)**, and bugs and ideas in its group, with `#fallo` (bug) or `#idea`.
+- On Telegram: news in the **[Diatonal channel](https://t.me/diatonal)**, and bugs and ideas in its group, with `#bug` or `#idea`.
 
 Tell us **what happened**, **what you expected** and **the steps** to make it happen again.
 
@@ -106,7 +106,7 @@ Paquete: `app.tonal.player.beta` (registrado en la verificación de desarrollado
 ### 🐞 Reportar un fallo
 
 - En la app: **Ajustes › Acerca de › Enviar un reporte**. Es un archivo de texto (versión, teléfono, ajustes de sonido, tu biblioteca en números y los cierres inesperados); los nombres de canciones solo van si tú lo activas. Tú eliges a quién mandarlo: la app no envía nada.
-- En Telegram: avisos en el **[canal Diatonal](https://t.me/diatonal)**, y fallos e ideas en su grupo, con `#fallo` o `#idea`.
+- En Telegram: avisos en el **[canal Diatonal](https://t.me/diatonal)**, y fallos e ideas en su grupo, con `#bug` o `#idea`.
 
 Cuenta **qué pasó**, **qué esperabas** y **los pasos** para que vuelva a pasar.
 
