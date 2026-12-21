@@ -63,7 +63,7 @@ Tell us **what happened**, **what you expected** and **the steps** to make it ha
 
 ### 🛡️ Privacy
 
-No ads, no tracking, no accounts. Everything stays on your phone: Diatonal doesn't ask for the internet permission.
+No ads, no tracking, no accounts. Everything stays on your phone: the beta doesn't ask for the internet permission. The Google Play version will use it only for the Pro purchase, through Google Play.
 
 ### 🏪 What about Google Play?
 
@@ -112,7 +112,7 @@ Cuenta **qué pasó**, **qué esperabas** y **los pasos** para que vuelva a pasa
 
 ### 🛡️ Privacidad
 
-Sin anuncios, sin rastreo, sin cuentas. Todo se queda en tu teléfono: Diatonal no pide el permiso de internet.
+Sin anuncios, sin rastreo, sin cuentas. Todo se queda en tu teléfono: la beta no pide el permiso de internet. La versión de Google Play lo usará solo para la compra de Pro, a través de Google Play.
 
 ### 🏪 ¿Y Google Play?
 
